@@ -1,6 +1,6 @@
 # Latifa Didouche
 **Élève ingénieure – Big Data & Intelligence Artificielle** (ENSIASD)
-Agadir, Maroc · À la recherche d'un stage PFE de 6 mois à partir de février 2027
+
 
 ## À propos
 Je conçois des systèmes d'IA appliqués à des cas concrets : agents et LLM,
